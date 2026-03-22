@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AotApp/AotApp.csproj" />
+  <Project Path="BenchmarkRunner/BenchmarkRunner.csproj" />
+  <Project Path="JitApp/JitApp.csproj" />
+</Solution>

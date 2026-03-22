@@ -1,0 +1,5 @@
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\win-x64\publish\JitApp.exe
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\win-x64\publish\JitApp.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\win-x64\publish\JitApp.deps.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\win-x64\publish\JitApp.runtimeconfig.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\win-x64\publish\JitApp.pdb

@@ -1,0 +1,1 @@
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\bin\Release\net10.0\win-x64\publish\AotApp.exe

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "QBvm1KKn6JI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Chandana.Jagath\\source\\repos\\AOTPerformanceDemo\\AotApp\\AotApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Chandana.Jagath\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\10.0.4\\microsoft.dotnet.ilcompiler.10.0.4.nupkg.sha512",
+    "C:\\Users\\Chandana.Jagath\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.4\\microsoft.net.illink.tasks.10.0.4.nupkg.sha512",
+    "C:\\Users\\Chandana.Jagath\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.4\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\JitApp.exe
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\JitApp.deps.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\JitApp.runtimeconfig.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\JitApp.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\bin\Release\net10.0\JitApp.pdb
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\JitApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\JitApp.AssemblyInfoInputs.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\JitApp.AssemblyInfo.cs
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\JitApp.csproj.CoreCompileInputs.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\JitApp.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\refint\JitApp.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\JitApp.pdb
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\JitApp.genruntimeconfig.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\JitApp\obj\Release\net10.0\ref\JitApp.dll

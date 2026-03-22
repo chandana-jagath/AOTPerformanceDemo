@@ -1,0 +1,14 @@
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\BenchmarkRunner.exe
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\BenchmarkRunner.deps.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\BenchmarkRunner.runtimeconfig.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\BenchmarkRunner.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\BenchmarkRunner.pdb
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\BenchmarkRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\BenchmarkRunner.AssemblyInfoInputs.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\BenchmarkRunner.AssemblyInfo.cs
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\BenchmarkRunner.csproj.CoreCompileInputs.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\BenchmarkRunner.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\refint\BenchmarkRunner.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\BenchmarkRunner.pdb
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\BenchmarkRunner.genruntimeconfig.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\obj\Release\net10.0\win-x64\ref\BenchmarkRunner.dll

@@ -1,0 +1,5 @@
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\publish\BenchmarkRunner.exe
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\publish\BenchmarkRunner.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\publish\BenchmarkRunner.deps.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\publish\BenchmarkRunner.runtimeconfig.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\BenchmarkRunner\bin\Release\net10.0\win-x64\publish\BenchmarkRunner.pdb

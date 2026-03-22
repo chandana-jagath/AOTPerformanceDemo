@@ -1,0 +1,14 @@
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\bin\Debug\net10.0\AotApp.exe
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\bin\Debug\net10.0\AotApp.deps.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\bin\Debug\net10.0\AotApp.runtimeconfig.json
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\bin\Debug\net10.0\AotApp.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\bin\Debug\net10.0\AotApp.pdb
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\AotApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\AotApp.AssemblyInfoInputs.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\AotApp.AssemblyInfo.cs
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\AotApp.csproj.CoreCompileInputs.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\AotApp.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\refint\AotApp.dll
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\AotApp.pdb
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\AotApp.genruntimeconfig.cache
+C:\Users\Chandana.Jagath\source\repos\AOTPerformanceDemo\AotApp\obj\Debug\net10.0\ref\AotApp.dll
